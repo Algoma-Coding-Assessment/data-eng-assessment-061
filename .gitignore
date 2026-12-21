@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+output/
+.DS_Store
+.idea/
+.vscode/
+output/state_year.csv
