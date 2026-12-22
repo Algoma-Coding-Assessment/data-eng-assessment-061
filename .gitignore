@@ -5,8 +5,9 @@ venv/
 .pytest_cache/
 .ipynb_checkpoints/
 .env
-output/
 .DS_Store
 .idea/
 .vscode/
-output/state_year.csv
+# Ignore build outputs, but keep the Part 4 answer
+output/*
+!output/rankings.csv
